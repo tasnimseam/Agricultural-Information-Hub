@@ -1,0 +1,155 @@
+.body-container {
+    margin: 0;
+    padding: 0;
+    background-color: #fcfcfc;
+    box-sizing: border-bo;
+}
+
+.main-header {
+    background-color: #2e7d32;
+    padding: 20px;
+    text-align: center;
+}
+
+.header-title {
+    color: white;
+    margin: 0;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;   
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.farming-section{
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .guide-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .guide-card{
+    background: white;
+    padding: 20px;
+    width: 300px;
+    height: 300px;
+    border-radius: 12px;
+  }
+
+  .guide-card img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  .guide-card h2{
+    color: #2e7d32;
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+
+  .guide-card p{
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+  }
+
+  .guide-card button{
+    padding: 10px 20px;
+    border: none;
+    background: #2e7d32;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+.content-wrapper {
+    max-width: 900px;
+    margin: auto;
+    padding: 10px;
+}
+
+.info-section {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.section-heading {
+    color: #2e7d32;
+    margin-top: 0;
+}
+
+.section-text {
+    color: #555;
+}
+
+
+.card {
+    display: flex;
+    gap: 15px;
+}
+
+.info-card {
+    flex: 1;
+    background-color: #e8f5e9;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+    }
+}
+
