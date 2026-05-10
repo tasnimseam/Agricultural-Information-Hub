@@ -78,6 +78,27 @@
     transition: 0.3s;
   }
 
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+
+.filter-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2e7d32; 
+    background-color: #ffffff;
+    border: 2px solid #2e7d32;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
 .content-wrapper {
     max-width: 900px;
     margin: auto;

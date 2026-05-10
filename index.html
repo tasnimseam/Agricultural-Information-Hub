@@ -22,57 +22,42 @@
         </nav>
     </header>
 
-        <section class="farming-section">
-
-            <div class="section-title">
-              <h1 style="color: #2e7d32;margin-bottom: 10px;">Farming Guides</h1>
-              <p>Learn modern farming techniques and best practices.</p>
-            </div>
-        
-            <div class="guide-container">
-        
-              <div class="guide-card">
-                <img style="width: 30%;" src="./src/img/crop.avif" alt="Crop Farming">
-        
-                <h2>Crop Farming</h2>
-        
-                <p>
-                  Learn step-by-step crop cultivation methods, soil preparation,
-                  irrigation, and harvesting techniques.
-                </p>
-        
-                <button>Read More</button>
-              </div>
-        
-              <div class="guide-card">
-                <img style="width: 30%;" src="./src/img/vegetable.avif" alt="Organic Farming">
-        
-                <h2>Organic Farming</h2>
-        
-                <p>
-                  Discover eco-friendly farming methods using natural fertilizers
-                  and organic pest control strategies.
-                </p>
-        
-                <button>Read More</button>
-              </div>
-        
-              <div class="guide-card">
-                <img style="width: 30%;" src="./src/img/seasonal.avif" alt="Seasonal Farming">
-        
-                <h2>Seasonal Farming</h2>
-        
-                <p>
-                  Understand seasonal crop planning, weather impact, and farming
-                  schedules for better production.
-                </p>
-        
-                <button>Read More</button>
-              </div>
-        
-            </div>
-        
-          </section>
+    <section class="farming-section">
+      <div class="section-title">
+        <h1 style="color: #2e7d32;margin-bottom: 10px;">Farming Guides</h1>
+        <p>Learn modern farming techniques and best practices.</p>
+      </div>
+  
+      <div class="filter-buttons" style="text-align: center; margin-bottom: 20px;">
+          <button class="filter-btn" data-target="all">All</button>
+          <button class="filter-btn" data-target="crop">Crop</button>
+          <button class="filter-btn" data-target="organic">Organic</button>
+          <button class="filter-btn" data-target="seasonal">Seasonal</button>
+      </div>
+  
+      <div class="guide-container">
+        <div class="guide-card" data-category="crop">
+          <img style="width: 30%;" src="./src/img/crop.avif" alt="Crop Farming">
+          <h2>Crop Farming</h2>
+          <p>Learn step-by-step crop cultivation methods...</p>
+          <button>Read More</button>
+        </div>
+  
+        <div class="guide-card" data-category="organic">
+          <img style="width: 30%;" src="./src/img/vegetable.avif" alt="Organic Farming">
+          <h2>Organic Farming</h2>
+          <p>Discover eco-friendly farming methods...</p>
+          <button>Read More</button>
+        </div>
+  
+        <div class="guide-card" data-category="seasonal">
+          <img style="width: 30%;" src="./src/img/seasonal.avif" alt="Seasonal Farming">
+          <h2>Seasonal Farming</h2>
+          <p>Understand seasonal crop planning...</p>
+          <button>Read More</button>
+        </div>
+      </div>
+  </section>
 
         <section id="crops" class="info-section">
             <h2 class="section-heading">Crop Details </h2>
@@ -103,6 +88,11 @@
         <p class="footer-copy">&copy; 2026 Agricultural Hub</p>
     </footer>
 
+
+
+
+
+    <script src="script.js"></script>
 </body>
 
 </html>
